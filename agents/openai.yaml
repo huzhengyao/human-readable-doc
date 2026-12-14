@@ -1,0 +1,3 @@
+interface:
+  display_name: "AI文档优化器"
+  short_description: "把 AI 文章和结构欠佳的文档，改成适合目标读者理解、执行和汇报的稿件"
